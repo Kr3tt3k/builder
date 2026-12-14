@@ -1,0 +1,16 @@
+#!/bin/sh
+# S70vendor (load_hisilicon) setzt Pads neu; im Boot-Log folgt auf sys_config_parse_board sofort
+# "usb 1-1: USB disconnect" (WLAN-Chip verliert das Pinmux). Deshalb Pinmux nach S70vendor
+# noch einmal setzen und WLAN neu hochziehen, bevor majestic startet.
+case "$1" in
+  start|"")
+    [ -x /usr/share/openipc/muxes.sh ] && /usr/share/openipc/muxes.sh
+    # SD-Karte: erst nach dem Pinmux laden (Modulname des Nebula-Treibers: sdhcinebula)
+    modprobe mmc_block 2>/dev/null
+    modprobe sdhcinebula 2>/dev/null
+    if [ -n "$(fw_printenv -n wlandev 2>/dev/null)" ]; then
+      ( sleep 4; ifdown wlan0 2>/dev/null; ifup wlan0 ) >/dev/null 2>&1 &
+    fi
+    ;;
+esac
+exit 0
