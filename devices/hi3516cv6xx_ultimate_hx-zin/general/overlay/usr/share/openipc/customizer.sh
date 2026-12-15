@@ -7,8 +7,8 @@ fw_setenv upgrade 'https://github.com/OpenIPC/builder/releases/download/latest/h
 fw_setenv wlandev rtl8733bu-hx-zin
 #
 # IR-Cut: zwei Pins aus dem Stock-Treiber (GPIO 1 und 8). Polaritaet pruefen.
-cli -s .nightMode.irCutPin1 1
-cli -s .nightMode.irCutPin2 8
+cli -s .nightMode.irCutPin1 8
+cli -s .nightMode.irCutPin2 1
 cli -s .nightMode.backlightPin 10
 cli -s .nightMode.whiteLightPin 11
 cli -s .nightMode.lightMonitor true
