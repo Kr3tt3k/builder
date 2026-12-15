@@ -10,7 +10,7 @@ fw_setenv wlandev rtl8733bu-hx-zin
 cli -s .nightMode.irCutPin1 1
 cli -s .nightMode.irCutPin2 8
 cli -s .nightMode.backlightPin 10
-cli -s .nightMode.WhitelightPin 11
+cli -s .nightMode.whiteLightPin 11
 cli -s .nightMode.lightMonitor true
 #
 # PTZ: zwei 4-Phasen-Schrittmotoren direkt an GPIOs (aus Stock motorpt.ko).
