@@ -38,6 +38,9 @@ BR2_LINUX_KERNEL_USE_CUSTOM_CONFIG=y
 BR2_LINUX_KERNEL_CUSTOM_CONFIG_FILE="$(EXTERNAL_VENDOR)/board/$(OPENIPC_SOC_FAMILY)/$(BR2_OPENIPC_SOC_MODEL).generic.config"
 # Kernel-Fragment: schaltet cfg80211/WLAN ein (im generischen cv6xx-Kernel aus)
 BR2_LINUX_KERNEL_CONFIG_FRAGMENT_FILES="$(EXTERNAL_VENDOR)/board/$(OPENIPC_SOC_FAMILY)/hi3516cv6xx-hx-zin.config"
+# extract-cert (CONFIG_SYSTEM_TRUSTED_KEYRING) mit Buildroots eigenem Host-OpenSSL bauen. Hosts mit OpenSSL 4 (Ubuntu 26.10)
+# haben die ENGINE-API nicht mehr; Buildroot 2024.02 bringt OpenSSL 3.2.3 mit.
+BR2_LINUX_KERNEL_NEEDS_HOST_OPENSSL=y
 BR2_ROOTFS_POST_IMAGE_SCRIPT="$(BR2_EXTERNAL_GENERAL_PATH)/scripts/post-image-split.sh"
 BR2_LINUX_KERNEL_UIMAGE=y
 BR2_LINUX_KERNEL_XZ=y
