@@ -1,4 +1,2 @@
 vfat
 exfat
-# Pan/Tilt-Treiber fuer majestic-af (ptz.actuator gpiostep): pan zuerst, dann tilt; Reihenfolge wie bei gpio-motors getestet
-gpiostep pan_gpios=49,51,48,50 tilt_gpios=9,63,62,6
