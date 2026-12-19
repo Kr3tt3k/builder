@@ -11,6 +11,7 @@ fill() {
 
 case "$1" in
 	start)
+		fill head pelco-d
 		# Weg von Anschlag zu Anschlag in gpiostep-Schritten. Startwerte aus der Stock-Konfiguration
 		# (pan_all=430, titl_all=145); die Einheit ist nicht bestaetigt, am Geraet nachmessen.
 		fill headPanTravel 430
