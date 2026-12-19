@@ -26,4 +26,6 @@ cli -s .audio.enabled true
 cli -s .audio.outputEnabled true
 cli -s .audio.speakerPin 12
 #
+cli -s .audio.input differential
+#
 exit 0
