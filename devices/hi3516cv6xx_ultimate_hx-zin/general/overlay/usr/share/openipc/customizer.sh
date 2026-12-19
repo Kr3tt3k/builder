@@ -18,9 +18,9 @@ cli -s .nightMode.lightMonitor true
 # Rueckfall ohne Plugin: fw_setenv ptz_control gpio (gpio-motors); vorher rmmod gpiostep.
 cli -s .ptz.enabled true
 cli -s .ptz.actuator gpiostep
-cli -s .ptz.headPanTravel: 430
-cli -s .ptz. headTiltTravel: 135
-cli -s .ptz. headCalibrate: true
+cli -s .ptz.headPanTravel 430
+cli -s .ptz.headTiltTravel 135
+cli -s .ptz.headCalibrate true
 fw_setenv ptz_control gpiostep
 fw_setenv ptz_caps 'pan tilt'
 #
