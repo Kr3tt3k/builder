@@ -39,9 +39,11 @@ Cootli CAMV0103          GK7202V300   SC223A    SSV6355_USB      NOR_8M    in pr
 CP Plus CP-UNC-TA21L2C   GK7205V200   SC223A    -                NOR_16M   video-ok, ir-cut-no, audio-no
 Emax Wyvern Link         SSC338Q      IMX415/335                 NOR_16M   done
 Escam QF002              HI3518EV100  JXH22     RTL8188EU_USB    NOR_8M    testing, video-ok, wifi-ok, ethernet-ok, pan/tilt-ok
+EYEPLUS AJ-GK7102C       GK7102C_A    OV9732    RDA5995_USB      NOR_8M    video-ok, wifi-ok, pan/tilt-ok, mic-ok, speaker-ok, day/night-ok (OpenIPC/firmware#3255)
 Foscam X5                SSC337DE     GC4653    RTL8188FU_USB    NOR_16M   done
 GARUS GSL-5030X-30AP-NM  HI3516EV200  SC2315E?  -                NOR_8M    done
 G.Craftsman GCA50        T31ZX        GC4653    -                NOR_16M   done
+Ginzzu HK-428W           FH8856V100   JXK05     MT7601U_USB      NOR       testing, video-ok (OpenIPC/firmware#3269), wifi untested with this profile (OpenIPC/firmware#3270)
 EC37-T11                 T20L         SC2232    RTL8188FU_USB    MOR_16M   in progress
 H3C TC2101               SSC337       JXQ03     RTL8188FU_USB    NOR_16M   done
 HB-WIFI-Z6 v1.2          T10          JXH62     RTL8188EU_USB    NOR_8M    in progress
@@ -50,6 +52,7 @@ HeimVision PE3020-W      AK3918EV300  JXF37     RTL8188FU_USB    NOR_8M    testi
 iFlytek XFP301-M         T31ZX        JXQ03     RTL8188FU_USB    NOR_16    research
 Imilab EC3 CMSXJ25A      SSC325       GC2053    MT7603UN_?       NOR_16M   in progress
 Dahua IPC-HFW1230SP-V2   SSC335DE     GC2053                     NOR_16M   done
+Dahua IPC-HFW4431R-Z     HI3516DV100  OV4689    -                NOR_16M   testing, this image booted (owner): video-ok, ethernet-ok, zoom/focus/af-ok (MS41909 SPI); ircut-ok, irled-ok on stock OpenIPC
 Imou IPC-C22E-S2-v2      SSC335DE     GC2053    RTL8188FU_USB    NOR_16M   done
 Imou IPC-C22EN (Cue 2)   HI3516EV200  SC2235    RTL8188FU_USB    NOR_8M    in progress
 Imou IPC-C22EP-S2        SSC325DE     SC2239    RTL8188FU_USB    NAND      testing stage 1
@@ -60,12 +63,14 @@ Jooan A6M-U              T23N         SC1346    ATBM6012B_USB    NOR_8M    **INI
 Jooan A6M-U vB           T23N         SC1A4T    ATBM6012B_USB    NOR_8M    **INIT** - in progress
 Jooan Q3R-U              T23N         SC1346    ATBM6012B_USB    NOR_8M    **INIT** - in progress
 JVS INGT10 GQS60EP       T10A         OV9750    -                NOR_8M    done
+Juan 5523-W6-Q           AK3918AV100X SC3336    AIC8800D80_USB   NOR_8M    testing, video-ok, wifi-ok, pan/tilt-ok (gpiostep), day/night-ok, ir-ok, audio-ok, sd-ok
 Lenovo Snowman 1080P     HI3518EV200  SC2035    RTL8188EUS_USB   NOR_16M   in progress, LightSensor-no
 LookCam V3089-V2         AK3918EV200  JXH63P    RTL8188FU_USB    NOR_8M    testing, video-ok, wifi-ok, softap-ok, irled-ok, day/night-ok, audio-ok, battery-ok (also NOR_16M ultimate)
 LSC 3215672              T23N         SC2331    ATBM6012B_USB    NOR_8M    **INIT** - progress
 MBK-IP4510A              RV1109       IMX335    -                eMMC      testing: stock-web-UI FLS upgrade-ok,video-ok; ircut-ok; irled-ok; audio-ok; sd-ok; zoom-no, af-no
 Meari Speed 6S           SSC333       JXF37     RTL8188FU_USB    NOR_16M   video-yes, wifi-yes, motors-no
 Mercury MS200C           SSC325       GC2053    RTL8188FU_USB    NOR_16M   done
+Mercury MIPC251-4 V2.0   SSC325       SC2231    -                NOR_8M    testing, video-ok, pan/tilt-ok, day/night-ok, audio-ok, sdcard-ok (OpenIPC/sensors#18)
 Misecu XM-63-AI-50W      XM550        SC5332    ATBM603X_USB     NOR_8M    testing, video-ok, wifi-ok (several-day owner test), ircut-ok, irled-ok, day/night-ok (exposure), speaker-ok, mic-ok
 Movols MO-805P           T40N         GC4653    -                NOR_8M    in progress, if NAND replaced to NOR
 Movols MO-805P           T40N         GC4653    -                NAND      in progress
@@ -120,6 +125,7 @@ VStarcam C8622           T23N         GC1084    AIC8800DC_USB    NOR_8M    testi
 XiongMai 85H50AI         HI3516EV300  IMX335    -                NOR_16M   testing, motorized zoom+focus (pelco-xm)
 XiongMai HI3516D_N81820  HI3516DV100  IMX291    -                NOR_16M   testing, motorized zoom+focus (ms41908 SPI)
 XiongMai IPC_G6S 20X     GK7205V300   IMX335    -                NOR_16M   untested, 20x zoom+focus (pelco-xm), board of Vixand IVG-G6S
+XiongMai IPG-N2-WE2      NT98566      2xSC223A  XM713G_USB       NOR_8M    testing, both lenses + panorama video-ok (OpenIPC/majestic#501), pan/tilt, this image untested
 XiongMai IVG-N8S         NT98566      IMX415    -                NOR_16M   testing, 4-lane video-ok (OpenIPC/majestic#390), this image untested
 XiongMai JZC-N51813L     HI3518CV100  AR0130    -                NOR_16M   testing, 18x zoom+focus (visca lens MCU)
 XiongMai XM72050200      GK7201V200   SC2336    RTL8733BU_USB    NOR_16M   done
@@ -179,6 +185,10 @@ Model names                            Our firmware
 
 Dahua IPC-HFW1230SP-V3          =>     Dahua IPC-HFW1230SP-V2
 Dahua IPC-C22C-LC               =>     Imou IPC-С22CP
+Dahua IPC-HFW5431R-Z            =>     Dahua IPC-HFW4431R-Z
+Ginzzu HK-429W                  =>     Ginzzu HK-428W
+Ginzzu HK-840W                  =>     Ginzzu HK-428W
+Ginzzu HK-841W                  =>     Ginzzu HK-428W
 Heimlink HM202                  =>     HeimVision HM202
 HeimVision HM202A               =>     HeimVision HM202
 Imou IPC-С22EP-A                =>     Imou IPC-С22CP
